@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.footer {
+    background-color: darkgreen;
+}
+
+.copyright {
+    background-color: rgb(229, 220, 136);
+}
+
+.links a {
+    text-decoration: none;
+    color: white;
+}
+
+.gallery{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.gallery img{
+    width: 370px;
+    height: 300px;
+    border: 2px solid #ff3d0036;
+    border-radius: 13px;
+    box-shadow: 4px 7px 7px 0px #00000042;
+    cursor: pointer;
+    margin: 10px;
+    transition: 400ms;
+}
+
+.gallery img:hover{
+    filter: grayscale(1);
+    transform: scale(1.03);
+
+}
+
+.card-body{
+    padding: 30px;
+}
+
+#comma{
+    color: pink;
+    font-size: 40px;
+}
+
+.title a{
+    text-decoration: none;
+    color: black;
+    margin: 20px;
+}
+
+.title li{
+    list-style-type: none;
+    display: inline;
+}
+
+.title{
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+
+.title a:hover{
+    background-color: red;
+    color: white;
+    padding: 10px;
+}
+
+
+
+
+
+
